@@ -118,8 +118,8 @@ jobs:
       kosli_trail: ${{ needs.setup.outputs.kosli_trail }}
       kosli_reference_name: ${{ needs.setup.outputs.service_name }}
       attest_to_kosli: ${{ github.ref == 'refs/heads/main' }}
+      kosli_service_account: ci-reporter
     secrets:
-      kosli_api_token: ${{ secrets.KOSLI_API_TOKEN }}
       docker_user: ${{ secrets.DOCKER_USER }}
       docker_pass: ${{ secrets.DOCKER_PASS }}
 
